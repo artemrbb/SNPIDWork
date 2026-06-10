@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "f67655f5-0dac-4121-8b8f-746efef8982c",
+    "Name": "SNPIDStatus",
+    "ModifiedOnUtc": "\/Date(1780924895000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Состояние PID"
+  }
+}

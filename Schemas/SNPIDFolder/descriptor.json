@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "b2c3738b-8a1a-46b1-b8ec-d9865dfa207b",
+    "Name": "SNPIDFolder",
+    "ModifiedOnUtc": "\/Date(1780925177000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Группа Запрос на PID"
+  }
+}

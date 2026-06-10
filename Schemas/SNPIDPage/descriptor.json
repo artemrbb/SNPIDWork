@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "51f0d385-f8ff-47a3-97c5-ddda5283581c",
+    "Name": "SNPIDPage",
+    "ModifiedOnUtc": "\/Date(1781004657000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Страница редактирования: \"Готовые PID\""
+  }
+}

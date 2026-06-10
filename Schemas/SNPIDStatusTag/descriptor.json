@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "4886d86f-815a-4ee5-a724-b5dba5335a38",
+    "Name": "SNPIDStatusTag",
+    "ModifiedOnUtc": "\/Date(1780924905000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Тег раздела Состояние PID"
+  }
+}

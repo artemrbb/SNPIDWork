@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="ru-RU">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Готовые PID" />
+			<Item Name="Columns.SNAccount.Caption" Value="Клиент" />
+			<Item Name="Columns.SNName.Caption" Value="Название" />
+			<Item Name="Columns.SNNotes.Caption" Value="Заметки" />
+			<Item Name="Columns.SNOwner.Caption" Value="Ответственный" />
+			<Item Name="Columns.SNPIDStatus.Caption" Value="Состояние PID" />
+			<Item Name="Columns.SNRequirements.Caption" Value="Требования" />
+			<Item Name="Columns.SNScopeApplication.Caption" Value="Область применения" />
+			<Item Name="EventsProcessSchema.Caption" Value="Бизнес-процесс" />
+		</Items>
+	</Group>
+</Resources>

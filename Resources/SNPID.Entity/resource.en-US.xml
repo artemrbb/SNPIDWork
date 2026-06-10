@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Запрос на PID" />
+			<Item Name="Columns.SNAccount.Caption" Value="Клиент" />
+			<Item Name="Columns.SNName.Caption" Value="Название" />
+			<Item Name="Columns.SNOwner.Caption" Value="Ответственный" />
+			<Item Name="Columns.SNPIDStatus.Caption" Value="Состояние PID" />
+			<Item Name="Columns.SNRequirements.Caption" Value="Требования" />
+			<Item Name="Columns.SNScopeApplication.Caption" Value="Область применения" />
+		</Items>
+	</Group>
+</Resources>

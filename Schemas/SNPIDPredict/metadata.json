@@ -1,0 +1,429 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ProcessSchemaManager",
+      "UId": "52b6ab53-e3a9-4590-9659-66573595ac98",
+      "A2": "SNPIDPredict",
+      "A5": "8974ac3e-ec51-4d53-b2ee-2ec25355a700",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "583af759-7310-85eb-e8d6-a836a5b01ed2",
+      "B8": "1.9.0.14114",
+      "FJ1": [],
+      "IJ1": true,
+      "BK8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+      "IJ10": true,
+      "BK15": [
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaMapping",
+          "UId": "cc17f090-c207-4f83-8d20-0fea9bb1b10d",
+          "A2": "MLDataPredictionUserTask1",
+          "A3": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A4": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "GT2": "[Element:{849cdab2-d9df-4252-8582-c257d0134b52}].[Parameter:{ea518f53-5efb-4406-97ae-d83293f6b0cd}]",
+          "GT3": "ea518f53-5efb-4406-97ae-d83293f6b0cd",
+          "GT5": "dbd995b3-643b-40ae-b155-e245ad31a94a",
+          "GT4": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "5c5a0d0a-5e2a-474c-8f3e-5ecf7f4b283b"
+          }
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaMapping",
+          "UId": "72e40c59-51ac-40df-aab9-e18f42fccff4",
+          "A2": "MLDataPredictionUserTask1",
+          "A3": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A4": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "GT2": "[Element:{849cdab2-d9df-4252-8582-c257d0134b52}].[Parameter:{d4c88e7a-837e-4428-895f-98e807283e38}]",
+          "GT3": "d4c88e7a-837e-4428-895f-98e807283e38",
+          "GT5": "66509a65-d453-47c1-917e-2848694d5a18",
+          "GT4": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "false"
+          }
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaMapping",
+          "UId": "b2c6d1dc-7c74-4456-9c4f-54af8c0d366c",
+          "A2": "MLDataPredictionUserTask1",
+          "A3": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A4": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "GT2": "[Element:{849cdab2-d9df-4252-8582-c257d0134b52}].[Parameter:{09603959-c7ae-445a-84c3-41bb0f339261}]",
+          "GT3": "09603959-c7ae-445a-84c3-41bb0f339261",
+          "GT5": "3ff13372-fc47-4340-bc56-2b2e0ed9444b",
+          "GT4": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+          "GT1": {}
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaMapping",
+          "UId": "9630b672-d8de-4f14-91d4-be806d3b68c5",
+          "A2": "MLDataPredictionUserTask1",
+          "A3": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A4": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "GT2": "[Element:{849cdab2-d9df-4252-8582-c257d0134b52}].[Parameter:{13bbb427-0a48-4d58-9acc-026bda4b619f}]",
+          "GT3": "13bbb427-0a48-4d58-9acc-026bda4b619f",
+          "GT5": "f42dfedb-7bdf-43b3-9790-00e37e865f2e",
+          "GT4": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+          "GT1": {
+            "GS1": 3,
+            "GS2": "[#[IsOwnerSchema:false].[IsSchema:false].[Element:{20cb4aae-cb83-4580-ad6f-e6ff9cd2ed95}].[Parameter:{a8555347-5155-469f-a307-e508d04dbb77}]#]"
+          }
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaMapping",
+          "UId": "fd72ce9a-f949-442d-a734-666d5603ba50",
+          "A2": "MLDataPredictionUserTask1",
+          "A3": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A4": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "GT2": "[Element:{849cdab2-d9df-4252-8582-c257d0134b52}].[Parameter:{80bafb89-e736-451c-a52e-7a863e30903f}]",
+          "GT3": "80bafb89-e736-451c-a52e-7a863e30903f",
+          "GT5": "a4846855-09ae-4c64-ba7d-9720d172f402",
+          "GT4": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+          "GT1": {}
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaMapping",
+          "UId": "03c5688c-7aa6-499e-b38a-9cd1701ea2c3",
+          "A2": "MLDataPredictionUserTask1",
+          "A3": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A4": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "GT2": "[Element:{849cdab2-d9df-4252-8582-c257d0134b52}].[Parameter:{e783e641-34ea-4e27-a241-e0a615aa22b4}]",
+          "GT3": "e783e641-34ea-4e27-a241-e0a615aa22b4",
+          "GT5": "4f555042-aacc-4252-8577-6499b6d9bb93",
+          "GT4": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+          "GT1": {}
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaMapping",
+          "UId": "d3b85e3e-6b09-4238-b9a9-873c96b20456",
+          "A2": "MLDataPredictionUserTask1",
+          "A3": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A4": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "GT2": "[Element:{849cdab2-d9df-4252-8582-c257d0134b52}].[Parameter:{e80c0439-de12-477a-9cb8-fec5fc4b35c3}]",
+          "GT3": "e80c0439-de12-477a-9cb8-fec5fc4b35c3",
+          "GT5": "0bf069ee-97aa-4d96-a892-a4e79682481b",
+          "GT4": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "3",
+            "GS5": "f6925dae-5a55-48b5-af60-bdd77b573b91"
+          }
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaMapping",
+          "UId": "56bc5cda-6aac-4f42-878f-cf36e916f058",
+          "A2": "MLDataPredictionUserTask1",
+          "A3": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A4": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "GT2": "[Element:{849cdab2-d9df-4252-8582-c257d0134b52}].[Parameter:{846853e8-8e97-4a19-8574-1f6a9f6a4c32}]",
+          "GT3": "846853e8-8e97-4a19-8574-1f6a9f6a4c32",
+          "GT5": "40adbba6-aca4-4b37-b8d0-8e1d94b39ccc",
+          "GT4": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "true",
+            "GS5": "f6925dae-5a55-48b5-af60-bdd77b573b91"
+          }
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaMapping",
+          "UId": "fdee4778-e98e-4a40-b7ea-f02d36948730",
+          "A2": "MLDataPredictionUserTask1",
+          "A3": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A4": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "GT2": "[Element:{849cdab2-d9df-4252-8582-c257d0134b52}].[Parameter:{cb9943aa-e95b-4dce-b421-98dc18207f98}]",
+          "GT3": "cb9943aa-e95b-4dce-b421-98dc18207f98",
+          "GT5": "d85e11d6-8ecd-7155-a81b-bab66e8c8436",
+          "GT4": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+          "GT1": {
+            "GS1": 3,
+            "GS2": "true",
+            "GS5": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+            "GS8": "false"
+          }
+        }
+      ],
+      "BK37": {
+        "BL1": "BPMSoft.Core.Process.ProcessSchemaParameter",
+        "UId": "cdd58be7-2dba-4a5e-869b-1ad5d6d7513a",
+        "A2": "NotificationCaption",
+        "A3": "52b6ab53-e3a9-4590-9659-66573595ac98",
+        "A4": "52b6ab53-e3a9-4590-9659-66573595ac98",
+        "L1": "8b3f29bb-ea14-4ce5-a5c5-293a929b6ba2",
+        "L8": {
+          "GS1": 3,
+          "GS2": "[#[PropertyValue:Caption]#]"
+        }
+      },
+      "BK1": "FFFFFFFF",
+      "BK2": "FFBBBBBB",
+      "BK3": [
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaLaneSet",
+          "UId": "c08cfc5b-5319-4e2b-906f-0ad9fc988007",
+          "A2": "LaneSet1",
+          "A3": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A4": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A5": "583af759-7310-85eb-e8d6-a836a5b01ed2",
+          "BL7": "11a47caf-a0d5-41fa-a274-a0b11f77447a",
+          "BL8": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "BM4": [
+            {
+              "BL1": "BPMSoft.Core.Process.ProcessSchemaLane",
+              "UId": "264777da-bd94-4277-b038-aab0d182210a",
+              "A2": "Lane1",
+              "A3": "52b6ab53-e3a9-4590-9659-66573595ac98",
+              "A4": "52b6ab53-e3a9-4590-9659-66573595ac98",
+              "A5": "583af759-7310-85eb-e8d6-a836a5b01ed2",
+              "IL2": "c08cfc5b-5319-4e2b-906f-0ad9fc988007",
+              "BL7": "abcd74b9-5912-414b-82ac-f1aa4dcd554e",
+              "BL8": "52b6ab53-e3a9-4590-9659-66573595ac98",
+              "CD1": [],
+              "CD2": [],
+              "CD4": "c08cfc5b-5319-4e2b-906f-0ad9fc988007",
+              "CD7": []
+            }
+          ]
+        }
+      ],
+      "BK5": [],
+      "BK4": [
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaTerminateEvent",
+          "UId": "ddbf05f2-2c62-468e-b376-268b40984ad6",
+          "A2": "TerminateEvent1",
+          "A3": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A4": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A5": "583af759-7310-85eb-e8d6-a836a5b01ed2",
+          "IL2": "264777da-bd94-4277-b038-aab0d182210a",
+          "BL3": "600;184",
+          "BL7": "1bd93619-0574-454e-bb4e-cf53b9eb9470",
+          "BL8": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "BN2": "31;31",
+          "BO3": true,
+          "FC1": []
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaUserTask",
+          "UId": "849cdab2-d9df-4252-8582-c257d0134b52",
+          "A2": "MLDataPredictionUserTask1",
+          "A3": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A4": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A5": "583af759-7310-85eb-e8d6-a836a5b01ed2",
+          "IL2": "264777da-bd94-4277-b038-aab0d182210a",
+          "BL3": "284;172",
+          "BL7": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+          "BL8": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "BN2": "69;55",
+          "BO3": true,
+          "BP2": [
+            {
+              "BL1": "BPMSoft.Core.Process.ProcessSchemaParameter",
+              "UId": "ea518f53-5efb-4406-97ae-d83293f6b0cd",
+              "A2": "MLModelId",
+              "A3": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+              "A4": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+              "IL2": "849cdab2-d9df-4252-8582-c257d0134b52",
+              "L1": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+              "L8": {
+                "GS1": 1,
+                "GS2": "5c5a0d0a-5e2a-474c-8f3e-5ecf7f4b283b",
+                "GS5": "52b6ab53-e3a9-4590-9659-66573595ac98"
+              },
+              "L6": true
+            },
+            {
+              "BL1": "BPMSoft.Core.Process.ProcessSchemaParameter",
+              "UId": "d4c88e7a-837e-4428-895f-98e807283e38",
+              "A2": "IsBatchPrediction",
+              "A3": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+              "A4": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+              "IL2": "849cdab2-d9df-4252-8582-c257d0134b52",
+              "L1": "90b65bf8-0ffc-4141-8779-2420877af907",
+              "L8": {
+                "GS1": 1,
+                "GS2": "false",
+                "GS5": "52b6ab53-e3a9-4590-9659-66573595ac98"
+              },
+              "L6": true
+            },
+            {
+              "BL1": "BPMSoft.Core.Process.ProcessSchemaParameter",
+              "UId": "09603959-c7ae-445a-84c3-41bb0f339261",
+              "A2": "PredictionFilterData",
+              "A3": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+              "A4": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+              "IL2": "849cdab2-d9df-4252-8582-c257d0134b52",
+              "L1": "394e160f-c8e0-46fa-9c0d-75d97e9e9169",
+              "L8": {}
+            },
+            {
+              "BL1": "BPMSoft.Core.Process.ProcessSchemaParameter",
+              "UId": "13bbb427-0a48-4d58-9acc-026bda4b619f",
+              "A2": "RecordId",
+              "A3": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+              "A4": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+              "IL2": "849cdab2-d9df-4252-8582-c257d0134b52",
+              "L1": "23018567-a13c-4320-8687-fd6f9e3699bd",
+              "L8": {
+                "GS1": 3,
+                "GS2": "[#[IsOwnerSchema:false].[IsSchema:false].[Element:{20cb4aae-cb83-4580-ad6f-e6ff9cd2ed95}].[Parameter:{a8555347-5155-469f-a307-e508d04dbb77}]#]",
+                "GS5": "52b6ab53-e3a9-4590-9659-66573595ac98"
+              },
+              "L9": "a1ec2df7-513e-46b7-b82f-6c0357c536b3"
+            },
+            {
+              "BL1": "BPMSoft.Core.Process.ProcessSchemaParameter",
+              "UId": "80bafb89-e736-451c-a52e-7a863e30903f",
+              "A2": "CFUserFilterData",
+              "A3": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+              "A4": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+              "IL2": "849cdab2-d9df-4252-8582-c257d0134b52",
+              "L1": "394e160f-c8e0-46fa-9c0d-75d97e9e9169",
+              "L8": {}
+            },
+            {
+              "BL1": "BPMSoft.Core.Process.ProcessSchemaParameter",
+              "UId": "e783e641-34ea-4e27-a241-e0a615aa22b4",
+              "A2": "CFItemFilterData",
+              "A3": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+              "A4": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+              "IL2": "849cdab2-d9df-4252-8582-c257d0134b52",
+              "L1": "8b3f29bb-ea14-4ce5-a5c5-293a929b6ba2",
+              "L8": {}
+            },
+            {
+              "BL1": "BPMSoft.Core.Process.ProcessSchemaParameter",
+              "UId": "e80c0439-de12-477a-9cb8-fec5fc4b35c3",
+              "A2": "TopN",
+              "A3": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+              "A4": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+              "IL2": "849cdab2-d9df-4252-8582-c257d0134b52",
+              "L1": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0",
+              "L8": {
+                "GS1": 1,
+                "GS2": "3",
+                "GS5": "52b6ab53-e3a9-4590-9659-66573595ac98"
+              }
+            },
+            {
+              "BL1": "BPMSoft.Core.Process.ProcessSchemaParameter",
+              "UId": "846853e8-8e97-4a19-8574-1f6a9f6a4c32",
+              "A2": "CFFilterAlreadyInteractedItems",
+              "A3": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+              "A4": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+              "IL2": "849cdab2-d9df-4252-8582-c257d0134b52",
+              "L1": "90b65bf8-0ffc-4141-8779-2420877af907",
+              "L8": {
+                "GS1": 1,
+                "GS2": "true",
+                "GS5": "52b6ab53-e3a9-4590-9659-66573595ac98"
+              }
+            },
+            {
+              "BL1": "BPMSoft.Core.Process.ProcessSchemaParameter",
+              "UId": "cb9943aa-e95b-4dce-b421-98dc18207f98",
+              "A2": "ConsiderTimeInFilter",
+              "A3": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+              "A4": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+              "IL2": "849cdab2-d9df-4252-8582-c257d0134b52",
+              "L1": "90b65bf8-0ffc-4141-8779-2420877af907",
+              "L8": {
+                "GS1": 3,
+                "GS2": "true",
+                "GS5": "f6925dae-5a55-48b5-af60-bdd77b573b91",
+                "GS8": "false"
+              }
+            }
+          ],
+          "CL2": "FFFFFFFF",
+          "J6": "f6925dae-5a55-48b5-af60-bdd77b573b91"
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaStartSignalEvent",
+          "UId": "20cb4aae-cb83-4580-ad6f-e6ff9cd2ed95",
+          "A2": "StartSignal1",
+          "A3": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A4": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A5": "583af759-7310-85eb-e8d6-a836a5b01ed2",
+          "IL2": "264777da-bd94-4277-b038-aab0d182210a",
+          "IL3": true,
+          "BL3": "50;184",
+          "BL7": "1129e72f-0e8c-445a-b2ea-463517e86395",
+          "BL8": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "BN2": "31;31",
+          "BO3": true,
+          "FC1": [
+            {
+              "BL1": "BPMSoft.Core.Process.ProcessSchemaParameter",
+              "UId": "a8555347-5155-469f-a307-e508d04dbb77",
+              "A2": "RecordId",
+              "A3": "52b6ab53-e3a9-4590-9659-66573595ac98",
+              "A4": "52b6ab53-e3a9-4590-9659-66573595ac98",
+              "IL2": "20cb4aae-cb83-4580-ad6f-e6ff9cd2ed95",
+              "L1": "23018567-a13c-4320-8687-fd6f9e3699bd",
+              "L8": {
+                "GS1": 1,
+                "GS2": ""
+              }
+            }
+          ],
+          "FC2": "a1ec2df7-513e-46b7-b82f-6c0357c536b3",
+          "ED1": false,
+          "DZ1": "null",
+          "DZ2": false,
+          "DZ3": true,
+          "DZ5": 2,
+          "DZ8": true,
+          "DZ11": true,
+          "DZ12": "{\"$type\":\"System.Collections.ObjectModel.Collection`1[[System.String, System.Private.CoreLib]], System.Private.CoreLib\",\"$values\":[\"9dddb257-36cc-1c35-d225-976fd50434cf\"]}",
+          "DZ13": "{\"className\":\"BPMSoft.FilterGroup\",\"serializedFilterEditData\":\"{\\\"className\\\":\\\"BPMSoft.FilterGroup\\\",\\\"items\\\":{\\\"c2122d5a-77c2-45ed-a63b-52c2e61177df\\\":{\\\"className\\\":\\\"BPMSoft.InFilter\\\",\\\"filterType\\\":4,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"className\\\":\\\"BPMSoft.ColumnExpression\\\",\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"SNPIDStatus\\\"},\\\"isAggregative\\\":false,\\\"key\\\":\\\"c2122d5a-77c2-45ed-a63b-52c2e61177df\\\",\\\"dataValueType\\\":10,\\\"leftExpressionCaption\\\":\\\"Состояние PID\\\",\\\"referenceSchemaName\\\":\\\"SNPIDStatus\\\",\\\"rightExpressions\\\":[{\\\"className\\\":\\\"BPMSoft.ParameterExpression\\\",\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"className\\\":\\\"BPMSoft.Parameter\\\",\\\"dataValueType\\\":10,\\\"value\\\":{\\\"Name\\\":\\\"Новый\\\",\\\"Id\\\":\\\"a75ef742-a4da-46aa-b1de-13810bd37808\\\",\\\"value\\\":\\\"a75ef742-a4da-46aa-b1de-13810bd37808\\\",\\\"displayValue\\\":\\\"Новый\\\"}}}]}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"SNPID\\\",\\\"key\\\":\\\"\\\"}\",\"dataSourceFilters\":\"{\\\"items\\\":{\\\"c2122d5a-77c2-45ed-a63b-52c2e61177df\\\":{\\\"filterType\\\":4,\\\"comparisonType\\\":3,\\\"isEnabled\\\":true,\\\"trimDateTimeParameterToDate\\\":false,\\\"leftExpression\\\":{\\\"expressionType\\\":0,\\\"columnPath\\\":\\\"SNPIDStatus\\\"},\\\"rightExpressions\\\":[{\\\"expressionType\\\":2,\\\"parameter\\\":{\\\"dataValueType\\\":10,\\\"value\\\":\\\"a75ef742-a4da-46aa-b1de-13810bd37808\\\"}}]}},\\\"logicalOperation\\\":0,\\\"isEnabled\\\":true,\\\"filterType\\\":6,\\\"rootSchemaName\\\":\\\"SNPID\\\"}\"}"
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaSequenceFlow",
+          "UId": "bed8be14-940d-449e-978b-02ec4d9477b8",
+          "A2": "SequenceFlow1",
+          "A3": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A4": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A5": "583af759-7310-85eb-e8d6-a836a5b01ed2",
+          "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+          "BL8": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "CI1": "20cb4aae-cb83-4580-ad6f-e6ff9cd2ed95",
+          "CI2": "849cdab2-d9df-4252-8582-c257d0134b52",
+          "CI3": "null",
+          "CI5": "FF939598",
+          "CI6": 1,
+          "CI11": "81;200",
+          "CI12": "284;200"
+        },
+        {
+          "BL1": "BPMSoft.Core.Process.ProcessSchemaSequenceFlow",
+          "UId": "ff04d4de-3852-4c0e-bae6-6ca76d7a2193",
+          "A2": "SequenceFlow2",
+          "A3": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A4": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "A5": "583af759-7310-85eb-e8d6-a836a5b01ed2",
+          "BL7": "0d8351f6-c2f4-4737-bdd9-6fbfe0837fec",
+          "BL8": "52b6ab53-e3a9-4590-9659-66573595ac98",
+          "CI1": "849cdab2-d9df-4252-8582-c257d0134b52",
+          "CI2": "ddbf05f2-2c62-468e-b376-268b40984ad6",
+          "CI3": "null",
+          "CI5": "FF939598",
+          "CI6": 1,
+          "CI11": "353;200",
+          "CI12": "600;200"
+        }
+      ],
+      "BK9": [],
+      "BK18": "Business Process",
+      "BK29": true,
+      "BK30": true,
+      "BK34": "null",
+      "Labels": [],
+      "BK24": []
+    }
+  }
+}

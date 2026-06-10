@@ -1,0 +1,16 @@
+﻿{
+  "Descriptor": {
+    "UId": "583af759-7310-85eb-e8d6-a836a5b01ed2",
+    "Name": "SNPIDWork",
+    "BPMSoftVersion": "1.9.0",
+    "ModifiedOnUtc": "\/Date(1780924444000)\/",
+    "Maintainer": "Customer",
+    "DependsOn": [
+      {
+        "UId": "3f299622-2079-4a62-ba18-6d32c1d0d6af",
+        "PackageVersion": "7.8.0",
+        "Name": "SalesEnterprise_Marketing_ServiceEnt"
+      }
+    ]
+  }
+}

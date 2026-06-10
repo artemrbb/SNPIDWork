@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "7890ff98-0e62-44bc-bc49-26d55ac2f965",
+    "Name": "SNMLSimilarPIDDetail",
+    "ModifiedOnUtc": "\/Date(1780995023000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Схема детали: \"Похожее PID\""
+  }
+}

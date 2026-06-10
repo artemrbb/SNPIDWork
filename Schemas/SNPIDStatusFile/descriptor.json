@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "369a13c4-f285-42f8-9928-ee64d5c50187",
+    "Name": "SNPIDStatusFile",
+    "ModifiedOnUtc": "\/Date(1780924897000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Файл и ссылка объекта Состояние PID"
+  }
+}

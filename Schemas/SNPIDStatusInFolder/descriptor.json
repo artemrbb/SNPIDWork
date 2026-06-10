@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "f3069ec4-1a12-416e-a126-dcb94b3a11b5",
+    "Name": "SNPIDStatusInFolder",
+    "ModifiedOnUtc": "\/Date(1780924903000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Состояние PID в группе"
+  }
+}

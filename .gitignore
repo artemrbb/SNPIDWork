@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+NuGet/
+*.user
+*.suo
+*.userprefs
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# BPMSoft
+*.dll
+*.pdb

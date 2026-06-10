@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "20374863-884d-4e28-8236-13e721c7ee26",
+    "Name": "SNPIDInTag",
+    "ModifiedOnUtc": "\/Date(1780925193000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Тег в записи раздела Запрос на PID"
+  }
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "e988dfc7-a9c0-474c-957e-7555ab931098",
+    "Name": "SNMLSimilarPIDPage",
+    "ModifiedOnUtc": "\/Date(1780994993000)\/",
+    "Parent": {
+      "UId": "d3cc497c-f286-4f13-99c1-751c468733c0",
+      "Name": "BasePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Карточка схемы: \"Похожее PID\""
+  }
+}

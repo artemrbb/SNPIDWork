@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "7644709b-3edc-41a0-8675-7602ae0cb12f",
+    "Name": "SNPIDStatus1Page",
+    "ModifiedOnUtc": "\/Date(1780924892000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Страница редактирования: \"Состояние PID\""
+  }
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "dcde4f03-1d7e-44c0-a3d2-a15536635386",
+    "Name": "SNPIDStatuscd8f3accSection",
+    "ModifiedOnUtc": "\/Date(1780924889000)\/",
+    "Parent": {
+      "UId": "7912fb69-4fee-429f-8b23-93943c35d66d",
+      "Name": "BaseSectionV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Схема раздела: \"Состояние PID\""
+  }
+}

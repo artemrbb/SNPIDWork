@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "332ad4a5-8d14-4756-9436-647e9fb33cd2",
+    "Name": "SNPIDSection",
+    "ModifiedOnUtc": "\/Date(1780994319000)\/",
+    "Parent": {
+      "UId": "7912fb69-4fee-429f-8b23-93943c35d66d",
+      "Name": "BaseSectionV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Схема раздела: \"Готовые PID\""
+  }
+}
